@@ -41,14 +41,6 @@ kitap-listesi/
 ├── app.js
 └── README.md
 
-🚀 Projeyi Çalıştırma
-
-Projeyi GitHub üzerinden bilgisayarınıza indirin.
-
-Proje klasörünü açın.
-
-index.html dosyasını tarayıcı üzerinden çalıştırın.
-
 Kitap listenizi oluşturmaya başlayın.
 
 🎯 Projenin Amacı
